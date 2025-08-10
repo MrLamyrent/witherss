@@ -1,0 +1,13 @@
+name: Witherss
+main: com.example.witherss.Witherss
+version: 2.1
+api-version: "1.21"
+commands:
+  witherss:
+    description: Управление плагином Witherss
+    usage: /witherss help
+    permission: witherss.use
+permissions:
+  witherss.use:
+    description: Использовать команды Witherss
+    default: op
